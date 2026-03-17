@@ -65,3 +65,18 @@ ul {
   font-size: x-large;
   font-weight: bolder;
 }
+
+button {
+  padding: 5px 10px; /* 4개를 쓰면 위 오 아래 왼 순으로 적용된다.*/
+  margin: 5px;
+  font-size: large;
+  font-weight: bold;
+  background-color: lightgray;
+  border-width: 1;
+  border-radius: 5px;
+}
+
+button:hover {
+  color: red;
+  background-color: yellow;
+}

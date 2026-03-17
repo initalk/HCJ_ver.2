@@ -18,7 +18,7 @@
             <a href="/">Home</a>
           </li>
           <li>
-            <a href="/about">about</a>
+            <a href="/about.html">about</a>
           </li>
           <li>
             <a href="/contact.html">Contact</a>
@@ -50,16 +50,16 @@
 
         <p>
           배경색 바꾸기 :
-          <button>Pink</button>
-          <button>Lightblue</button>
-          <button>Yellow</button>
-          <button>Reset</button>
+          <button onclick="pink()">Pink</button> <!--onclick="pink()" : 버튼을 누르면 JS에서 만든 함수를 실행한다-->
+          <button onclick="lightblue()">Lightblue</button>
+          <button onclick="yellow()">Yellow</button>
+          <button onclick="Reset()">Reset</button>
         </p>
         <p>
           배워봅시다 :
-          <button>HTML5</button>
-          <button>CSS3</button>
-          <button>Javascript</button>
+          <button onmouseover="showhtml()" onmouseout="hide()">HTML5</button>
+          <button onmouseover="showcss()" onmouseout="hide()">CSS3</button>
+          <button onmouseover="showjs()" onmouseout="hide()">Javascript</button>
         </p>
         <hr />
         <br />
